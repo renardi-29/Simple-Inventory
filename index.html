@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simple Inventory</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Simple Inventory</h1>
+        <p>Sistem inventory sederhana untuk mengelola stok barang.</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Daftar Barang</h2>
+
+            <button id="addButton">
+                + Tambah Barang
+            </button>
+        </section>
+
+        <section>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nama Barang</th>
+                        <th>Kategori</th>
+                        <th>Stok</th>
+                        <th>Harga</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+
+                <tbody id="inventoryTable">
+                    <!-- Data akan muncul di sini -->
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
